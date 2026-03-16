@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-cafe-brown: #4A3728;
+  --color-cafe-cream: #FDFBF7;
+  --color-cafe-sage: #8DAA91;
+  --color-cafe-tan: #D2B48C;
+}
+
+@layer base {
+  body {
+    @apply bg-cafe-cream text-cafe-brown font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass-nav {
+  @apply bg-cafe-cream/80 backdrop-blur-md border-b border-cafe-brown/10;
+}
+
+.btn-primary {
+  @apply bg-cafe-brown text-cafe-cream px-6 py-3 rounded-full font-medium transition-all hover:bg-cafe-brown/90 hover:scale-105 active:scale-95;
+}
+
+.btn-secondary {
+  @apply border-2 border-cafe-brown text-cafe-brown px-6 py-3 rounded-full font-medium transition-all hover:bg-cafe-brown hover:text-cafe-cream hover:scale-105 active:scale-95;
+}
+
+.menu-card {
+  @apply bg-white p-6 rounded-2xl shadow-sm border border-cafe-brown/5 transition-all hover:shadow-md hover:-translate-y-1;
+}
