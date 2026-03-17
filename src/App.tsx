@@ -79,9 +79,9 @@ const menuData: MenuCategory[] = [
 ];
 
 const popularItems = [
-  { name: "Signature Latte", category: "Drinks", image: "https://picsum.photos/seed/latte/400/300" },
-  { name: "Fresh Croissants", category: "Pastries", image: "https://picsum.photos/seed/croissant/400/300" },
-  { name: "Avocado Toast", category: "Breakfast", image: "https://picsum.photos/seed/toast/400/300" },
+  { name: "Signature Latte", category: "Drinks", image: "https://scontent.facc9-1.fna.fbcdn.net/v/t51.75761-15/481207158_17890066422195435_7507990535308113358_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=13d280&_nc_ohc=bsacD8RxOykQ7kNvwGM3KgH&_nc_oc=Adk5p9Rq4_kwz5wAI6mLxHxdMqNnW4AzBaDm1vCMPUIAqDDlcneJ4IQXNKB0x1ZxDrA&_nc_zt=23&_nc_ht=scontent.facc9-1.fna&_nc_gid=_T6c-SABZFXEwPe5qFW2CQ&_nc_ss=8&oh=00_AfynwyE2qC5YaO6YOx4LLws19wsJ-ejODHgDRBnm6KQ2KA&oe=69BF8847" },
+  { name: "Fresh Croissants", category: "Pastries", image: "https://www.theflavorbender.com/wp-content/uploads/2020/05/French-Croissants-SM-2363.jpg" },
+  { name: "Avocado Toast", category: "Breakfast", image: "https://cookieandkate.com/images/2012/04/avocado-toast-variations.jpg" },
 ];
 
 // --- Components ---
@@ -335,7 +335,7 @@ const AboutPage = () => (
         >
           <div className="aspect-[4/5] rounded-[40px] overflow-hidden shadow-2xl">
             <img 
-              src="https://picsum.photos/seed/cafe-interior/800/1000" 
+              src="https://tse1.mm.bing.net/th/id/OIP.SxvSJEo0G8vfDzBiH-vmZwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" 
               alt="Café Interior" 
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -458,7 +458,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Our Location</h4>
-                  <p className="text-cafe-brown/60">123 Coffee Lane, Brewville, CA 90210</p>
+                  <p className="text-cafe-brown/60">Ghana, Accra, West Hills City</p>
                 </div>
               </div>
 
@@ -468,7 +468,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Phone Number</h4>
-                  <p className="text-cafe-brown/60">(555) 123-4567</p>
+                  <p className="text-cafe-brown/60">+233 55 932 9955</p>
                 </div>
               </div>
 
@@ -478,7 +478,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Email Address</h4>
-                  <p className="text-cafe-brown/60">hello@simplecafe.com</p>
+                  <p className="text-cafe-brown/60">ermills577@gmail.com</p>
                 </div>
               </div>
 
@@ -561,7 +561,7 @@ const ContactPage = () => {
         {/* Map Placeholder */}
         <div className="mt-24 rounded-[40px] overflow-hidden h-[400px] relative shadow-lg">
           <img 
-            src="https://picsum.photos/seed/cafe-map/1200/400" 
+            src="https://th.bing.com/th/id/R.47bf87df12832d6bf78e0305867e8ea2?rik=ult2LcHMJXIXtQ&riu=http%3a%2f%2fwww.atterbury.co.za%2fwp-content%2fuploads%2f2015%2f06%2fWesthills-541-Edit.jpg&ehk=XkQRf%2bFGWJoxQSn9pcnZgr0MnPFEXn4ooKjLPYR2gZk%3d&risl=&pid=ImgRaw&r=0" 
             alt="Map Location" 
             className="w-full h-full object-cover grayscale"
             referrerPolicy="no-referrer"
@@ -573,7 +573,7 @@ const ContactPage = () => {
               </div>
               <div>
                 <h4 className="font-bold">Simple Café</h4>
-                <p className="text-sm text-cafe-brown/60">123 Coffee Lane, Brewville</p>
+                <p className="text-sm text-cafe-brown/60">Ghana, Accra, West Hills City</p>
               </div>
             </div>
           </div>
@@ -627,15 +627,15 @@ const Footer = ({ onNavigate }: { onNavigate: (p: Page) => void }) => (
           <ul className="space-y-4 text-cafe-cream/60">
             <li className="flex items-center gap-3">
               <Phone size={16} className="text-cafe-tan" />
-              <span>(555) 123-4567</span>
+              <span>+233 55 932 9955</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={16} className="text-cafe-tan" />
-              <span>hello@simplecafe.com</span>
+              <span>ermills577@gmail.com</span>
             </li>
             <li className="flex items-start gap-3">
               <MapPin size={16} className="text-cafe-tan mt-1" />
-              <span>123 Coffee Lane, Brewville, CA 90210</span>
+              <span>Ghana, Accra, West Hills City</span>
             </li>
           </ul>
         </div>
